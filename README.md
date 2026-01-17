@@ -16,8 +16,6 @@ This project focuses on UI design, layout structure, and responsive web developm
 ## 📂 Project Purpose
 This project was built to strengthen frontend fundamentals and improve CSS layout and styling skills.
 
-## 📸 Screenshots
-(Add screenshots here)
 
 ## 🌐 Live Demo
 (If deployed using GitHub Pages, add link here)
