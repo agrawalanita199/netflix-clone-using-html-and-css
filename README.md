@@ -18,7 +18,7 @@ This project was built to strengthen frontend fundamentals and improve CSS layou
 
 
 ## 🌐 Live Demo
-(If deployed using GitHub Pages, add link here)
+
 
 ## ✍️ Author
 Anita Agrawal
